@@ -1,0 +1,65 @@
+[05-Mar-2026 15:55:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:55:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:55:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:55:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:55:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:55:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:56:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:56:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:56:33 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:56:33 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:56:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:56:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
+[05-Mar-2026 15:57:48 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'user_database_bapak'@'localhost' (using password: YES) in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php:18
+Stack trace:
+#0 /home/aioaomjk/def2026-dh.disdikporadps.id/index.php(2): require()
+#1 {main}
+  thrown in /home/aioaomjk/def2026-dh.disdikporadps.id/db.php on line 18
